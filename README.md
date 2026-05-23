@@ -269,11 +269,6 @@ This project uses the [**Amazon Fine Food Reviews**](https://www.kaggle.com/data
 | ✅ **Unit Tests**            | Add pytest suite for all modules                             |
 | ☁️ **Cloud Deployment**     | Deploy on AWS / GCP / Azure with CI/CD                       |
 
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
