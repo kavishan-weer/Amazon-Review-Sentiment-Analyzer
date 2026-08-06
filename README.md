@@ -277,7 +277,3 @@ This project uses the [**Amazon Fine Food Reviews**](https://www.kaggle.com/data
 **Kavishan Weerasinghe**
 
 ---
-
-<p align="center">
-  Made with ❤️ and Python
-</p>
